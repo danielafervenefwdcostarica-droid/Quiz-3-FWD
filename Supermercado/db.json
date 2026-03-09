@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Administrador",
+      "email": "admin@super.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "16b0",
+      "name": "mich",
+      "email": "mich@1",
+      "password": "1234",
+      "role": "cliente"
+    },
+    {
+      "id": "ec49",
+      "name": "yo",
+      "email": "yo@1",
+      "password": "12345",
+      "role": "cliente"
+    },
+    {
+      "id": "8ddc",
+      "name": "Octavio Cascante",
+      "email": "oc@1",
+      "password": "4321",
+      "role": "cliente"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Toronja",
+      "price": 750,
+      "image": "/img/toronja.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Pollo Asado",
+      "price": 4500,
+      "image": "/img/pollo.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Gelatina",
+      "price": 900,
+      "image": "/img/gelatina.webp"
+    },
+    {
+      "id": "4",
+      "name": "Pan",
+      "price": 1200,
+      "image": "/img/pan.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Olla arrocera",
+      "price": 12565,
+      "image": "/img/olla.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Pintura Color Turquesa",
+      "price": 16000,
+      "image": "/img/Pintura.webp"
+    }
+  ]
+}
