@@ -14,7 +14,7 @@ async function getUsuarios() {
 }
 
 // POST USUARIOS 
-async function postUsuarios(usuario) {
+async function postUsuarios(usuario: any) {
     try {
         const respuesta = await fetch(`${BASE_URL}/users`, {
             method: "POST",
@@ -33,7 +33,7 @@ async function postUsuarios(usuario) {
 }
 
 // PUT USUARIOS
-async function putUsuarios(usuario, id) {
+async function putUsuarios(usuario: any, id: string) {
     try {
         const respuesta = await fetch(`${BASE_URL}/users/${id}`, {
             method: "PUT",
@@ -52,7 +52,7 @@ async function putUsuarios(usuario, id) {
 }
 
 // DELETE
-async function deleteUsuarios(id) {
+async function deleteUsuarios(id: string) {
     try {
         const respuesta = await fetch(`${BASE_URL}/users/${id}`, {
             method: "DELETE",

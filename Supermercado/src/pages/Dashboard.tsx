@@ -1,8 +1,14 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+type Product = {
+    id: string;
+    name: string;
+    price: number;
+};
+
 function Dashboard() {
-    const [products, setProducts] = useState([]);
+    const [products, setProducts] = useState<Product[]>([]);
     const navigate = useNavigate();
 
     useEffect(() => {
@@ -11,7 +17,7 @@ function Dashboard() {
             .then(data => setProducts(data));
     }, []);
 
-    const deleteProduct = async (id) => {
+    const deleteProduct = async (id:string) => {
         await fetch(`http://localhost:3000/products/${id}`, {
             method: "DELETE"
         });

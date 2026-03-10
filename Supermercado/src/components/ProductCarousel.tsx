@@ -1,11 +1,18 @@
 import { useEffect, useState, useRef } from "react";
 import { productService } from "../services/productService";
 
+interface Product {
+    id: number;
+    name: string;
+    image: string;
+    price: number;
+}
+
 function ProductCarousel() {
-    const [products, setProducts] = useState([]);
+    const [products, setProducts] = useState<Product[]>([]);
     const [showToast, setShowToast] = useState(false);
     const [lastProduct, setLastProduct] = useState("");
-    const carouselRef = useRef(null);
+    const carouselRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         productService.getProducts()
@@ -13,7 +20,7 @@ function ProductCarousel() {
             .catch(error => console.error("Error fetching products:", error));
     }, []);
 
-    const scroll = (direction) => {
+    const scroll = (direction: string) => {
         if (carouselRef.current) {
             const { scrollLeft, clientWidth } = carouselRef.current;
             const scrollAmount = clientWidth * 0.8;
@@ -25,7 +32,7 @@ function ProductCarousel() {
         }
     };
 
-    const agregarProducto = (name) => {
+    const agregarProducto = (name: string) => {
         setLastProduct(name);
         setShowToast(true);
         setTimeout(() => setShowToast(false), 2000);

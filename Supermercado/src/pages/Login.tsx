@@ -4,16 +4,16 @@ import { userService } from "../services/userService";
 
 function Login() {
     const navigate = useNavigate();
-    const [email, setEmail] = useState("");
-    const [password, setPassword] = useState("");
+    const [email, setEmail] = useState<string>("");
+    const [password, setPassword] = useState<string>("");
 
-    const handleLogin = async (e) => {
+    const handleLogin = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
 
         try {
             const users = await userService.getAllUsers();
             const user = users.find(
-                u => u.email === email && u.password === password
+                (u: any) => u.email === email && u.password === password
             );
 
             if (user) {
